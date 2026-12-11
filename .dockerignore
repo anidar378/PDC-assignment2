@@ -1,0 +1,16 @@
+.git
+.gitignore
+AWS.txt
+access.txt
+Ass2.txt
+A.py
+*.pem
+kaggle/
+data/
+scripts/
+tests/
+*.md
+*.pdf
+__pycache__/
+*.py[cod]
+.venv/

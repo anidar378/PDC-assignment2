@@ -1,0 +1,27 @@
+# Local secrets and assignment source files
+AWS.txt
+access.txt
+Ass2.txt
+A.py
+*.pem
+
+# Model artifacts, splits, and build outputs
+*.pt
+*.pth
+metrics.json
+benchmark.json
+train.txt
+test.txt
+kaggle_out/
+kaggle/build_info.json
+tmp_*/
+*.pdf
+*.png
+*.jpg
+
+# Python / env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
